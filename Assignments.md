@@ -4,7 +4,7 @@ There will be two assignments you need to hand in to pass this course (not inclu
 * Groups
     * Assignments should be handed in, in groups of approx. 3 members. Fewer members is allowed, just be aware that all handins are judged the same regardless of the number of members.
     * It is preferred that you work in the same groups throughout the semester.
-    * All group members should be familiar with every aspect of each assignment. You can split up writing, editing, etc. but everyone should be able to solve every exercise. If you are unable to solve an exercise don't hesitate to seek help with a fellow student or me. Asking for help will never impact your grade negatively, we're here to learn after all.
+    * All group members should be familiar with every aspect of each assignment. You can split up writing, editing, etc. but everyone should be able to solve every exercise.
 
 * Format
     * Handins must be Jupyter notebooks, with the file format .ipynb.
