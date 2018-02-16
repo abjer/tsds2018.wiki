@@ -1,6 +1,6 @@
 ![andreas](https://www2.adm.ku.dk/selv/pls/prt_www40.hentindhold_cms?p_personid=296313)
 
-[Andreas Bjerre-Nielsen](abjer.github.io) (ABN)
+[Andreas Bjerre-Nielsen](https://abjer.github.io) (ABN)
 
 ![david](https://www2.adm.ku.dk/selv/pls/prt_www40.hentindhold_cms?p_personid=28460)
 
