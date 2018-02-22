@@ -22,20 +22,24 @@ Before the course starts we expect that you have [prepared for the course](https
 
 
 * Week 3 (Feb. 22): *Data modelling*. [ABN] Short recap of basic machine learning concepts.
-  * *Readings*: The following subsections in Raschka (2017)
-    * Chapter 3: A Tour of Machine Learning Classifiers Using scikit-learn
-      * Choosing a classification algorithm
-      * First steps with scikit-learn – training a perceptron
-      * Modeling class probabilities via logistic regression
-    * Chapter 10: Predicting Continuous Target Variables with Regression Analysis
-      * Introducing linear regression
-      * Implementing an ordinary least squares linear regression model
-      * Evaluating the performance of linear regression models
-      * Using regularized methods for regression
-      * Turning a linear regression model into a curve – polynomial regression
-    * Chapter 11: Working with Unlabeled Data – Clustering Analysis
-      * Grouping objects by similarity using k-means
-
+  * *Readings*: 
+    * Raschka (2017), read the following subsections
+        * Chapter 3: A Tour of Machine Learning Classifiers Using scikit-learn
+          * Choosing a classification algorithm
+          * First steps with scikit-learn – training a perceptron
+          * Modeling class probabilities via logistic regression
+        * Chapter 10: Predicting Continuous Target Variables with Regression Analysis
+          * Introducing linear regression
+          * Implementing an ordinary least squares linear regression model
+          * Evaluating the performance of linear regression models
+          * Using regularized methods for regression
+          * Turning a linear regression model into a curve – polynomial regression
+        * Chapter 11: Working with Unlabeled Data – Clustering Analysis
+          * Grouping objects by similarity using k-means
+    * Friedman, J., Hastie T., and R. Tibshirani (2017), read the following subsections
+      * Regularization/shrinkage, 3.4.1-3.4.3
+      * Clustering and k-means, 14.3, 14.3.1, 14.3.2, 14.3.6
+      * Principal components, 14.5.1
 * Week 4 (Mar. 1): *Networks 1*. [UA] Introduction to networks: types, applications and limitations. Representing and describing networks.
 
 * Week 5 (Mar. 8): *Networks 2*. [UA] Processes on networks: clustering and spreading. Null models.
