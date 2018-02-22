@@ -16,9 +16,25 @@ Before the course starts we expect that you have [prepared for the course](https
 
         * Download and install **Python 3.6** from the [Anaconda distribution](https://www.anaconda.com/download/#macos) (not version 2.7).
 
-* Week 2 (Feb. 15): *Scraping and structuring*. [SR/ABN] Data scraping, merging, structuring.
+* Week 2 (Feb. 15): *Scraping and structuring*. [SR/ABN] We provide a brief recap of data scraping and data structuring.
+  * *Readings*: 
+    * The three part blog by Greg Reda ['Intro to pandas data structures'](http://www.gregreda.com/2013/10/26/intro-to-pandas-data-structures/)
+
 
 * Week 3 (Feb. 22): *Data modelling*. [ABN] Short recap of basic machine learning concepts.
+  * *Readings*: The following subsections in Raschka (2017)
+    * Chapter 3: A Tour of Machine Learning Classifiers Using scikit-learn
+      * Choosing a classification algorithm
+      * First steps with scikit-learn – training a perceptron
+      * Modeling class probabilities via logistic regression
+    * Chapter 10: Predicting Continuous Target Variables with Regression Analysis
+      * Introducing linear regression
+      * Implementing an ordinary least squares linear regression model
+      * Evaluating the performance of linear regression models
+      * Using regularized methods for regression
+      * Turning a linear regression model into a curve – polynomial regression
+    * Chapter 11: Working with Unlabeled Data – Clustering Analysis
+      * Grouping objects by similarity using k-means
 
 * Week 4 (Mar. 1): *Networks 1*. [UA] Introduction to networks: types, applications and limitations. Representing and describing networks.
 
