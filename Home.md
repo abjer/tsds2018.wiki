@@ -26,7 +26,7 @@ Before the course starts we expect that you have [prepared for the course](https
     * Raschka and Mirjalili (2017), read the following subsections
         * Chapter 3: A Tour of Machine Learning Classifiers Using scikit-learn
           * Choosing a classification algorithm
-          * First steps with scikit-learn – training a perceptron
+          * First steps with scikit-learn 
           * Modeling class probabilities via logistic regression
         * Chapter 10: Predicting Continuous Target Variables with Regression Analysis
           * Introducing linear regression
