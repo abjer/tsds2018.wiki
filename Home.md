@@ -23,7 +23,7 @@ Before the course starts we expect that you have [prepared for the course](https
 
 * Week 3 (Feb. 22): *Data modelling*. [ABN] Short recap of basic machine learning concepts.
   * *Readings*: 
-    * Raschka (2017), read the following subsections
+    * Raschka and Mirjalili (2017), read the following subsections
         * Chapter 3: A Tour of Machine Learning Classifiers Using scikit-learn
           * Choosing a classification algorithm
           * First steps with scikit-learn – training a perceptron
