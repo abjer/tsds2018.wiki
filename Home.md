@@ -40,7 +40,12 @@ Before the course starts we expect that you have [prepared for the course](https
       * Regularization/shrinkage, 3.4.1-3.4.3
       * Clustering and k-means, 14.3, 14.3.1, 14.3.2, 14.3.6
       * Principal components, 14.5.1
+
 * Week 4 (Mar. 1): *Networks 1*. [UA] Introduction to networks: types, applications and limitations. Representing and describing networks.
+
+    * *Preparation*: Compile examples in your mind of what nodes and links in a network can represent. Understand what the following terms mean: path, adjacency matrix, sparse, connectedness, centrality, local clustering, and communities. 
+
+        * Read [Network Science](http://barabasi.com/networksciencebook/) chapter 1, 2, 9. Specifically read the four blocks [1.2-5], [2.1-5], [2.9-10], [9.1].
 
 * Week 5 (Mar. 8): *Networks 2*. [UA] Processes on networks: clustering and spreading. Null models.
 
