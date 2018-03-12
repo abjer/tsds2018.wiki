@@ -22,8 +22,8 @@ Before the course starts we expect that you have [prepared for the course](https
 
 
 * Week 3 (Feb. 22): *Data modelling*. [ABN] Short recap of basic machine learning concepts.
-  * *Readings*: 
-    * Raschka and Mirjalili (2017), read the following subsections
+  * *Preparation:* read the following subsections. 
+    * Raschka and Mirjalili (2017)
         * Chapter 3: A Tour of Machine Learning Classifiers Using scikit-learn
           * Choosing a classification algorithm
           * First steps with scikit-learn 
@@ -36,7 +36,7 @@ Before the course starts we expect that you have [prepared for the course](https
           * Turning a linear regression model into a curve – polynomial regression
         * Chapter 11: Working with Unlabeled Data – Clustering Analysis
           * Grouping objects by similarity using k-means
-    * Friedman, J., Hastie T., and R. Tibshirani (2017), read the following subsections
+    * Friedman, J., Hastie T., and R. Tibshirani (2017)
       * Regularization/shrinkage, 3.4.1-3.4.3
       * Clustering and k-means, 14.3, 14.3.1, 14.3.2, 14.3.6
       * Principal components, 14.5.1
@@ -50,6 +50,16 @@ Before the course starts we expect that you have [prepared for the course](https
 * Week 5 (Mar. 8): *Networks 2*. [UA] Processes on networks: clustering and spreading. Null models.
 
 * Week 6 (Mar. 15): *Spatial data*. [ABN] Learn to efficiently use geolocation data. Topics including working spatial shapes (polygons, lines etc.) and methods for storage, manipulation, changing coordinate system, feature extraction as well as plotting data.
+  * *Preparation:* read the following subsections. 
+    * Gimond (2017)
+      * Required reading:
+        * Chapters 1, 2, 3.1.1, 5, 8.2, 8.3, 9, 14.1
+      * Further topics:
+        * Good maps: chapter 4, 6
+    * Inspirational:
+      * Alex Hern in The Guardian on Jan 28, 2018: [*Fitness tracking app Strava gives away location of secret US army bases*](https://www.theguardian.com/world/2018/jan/28/fitness-tracking-app-gives-away-location-of-secret-us-army-bases)
+      * Ali Winston in The Verge on Feb 27, 2018: [*Palantir has secretly been using New Orleans to test its predictive policing technology*](https://www.theverge.com/2018/2/27/17054740/palantir-predictive-policing-tool-new-orleans-nopd)
+
 
 * Week 7 (Mar. 22): *Text*. [SR] Vectorization, transformations, graphbased and latent representations of text. 
 
