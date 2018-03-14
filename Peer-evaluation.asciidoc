@@ -2,7 +2,7 @@ We will be using Peergrade for peer evaluations. Head over to http://peergrade.i
 
 **How?**
 
-1. You hand in your assignment on behalf or your group (or someone in your group does it for you). NOTE: EVERYONE IN THE GROUP MUST SIGN UP FOR PEERGRADE!!
+1. You hand in your assignment on behalf or your group (or someone in your group does it for you). EVERYONE IN THE GROUP MUST SIGN UP FOR PEERGRADE.
 2. Each of you is assigned 2-3 assignments to review (never your own).
 3. You get all the feedback that your assignment received.
 4. You rate the quality of the feedback. 
