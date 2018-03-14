@@ -2,7 +2,7 @@ There will be two assignments you need to hand in to pass this course (not inclu
 
 **Formalia**
 * Groups
-    * Assignments should be handed in, in groups of approx. 3 members. Fewer members is allowed, just be aware that all handins are judged the same regardless of the number of members.
+    * Assignments should be handed in, in groups of max. 3 members. Fewer members is allowed, just be aware that all handins are judged the same regardless of the number of members.
     * It is preferred that you work in the same groups throughout the semester.
     * All group members should be familiar with every aspect of each assignment. You can split up writing, editing, etc. but everyone should be able to solve every exercise.
 
