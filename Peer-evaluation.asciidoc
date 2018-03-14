@@ -3,9 +3,9 @@ We will be using Peergrade for peer evaluations. Head over to http://peergrade.i
 **How?**
 
 1. You hand in your assignment on behalf or your group and tag its members (or someone else in your group does it). EVERYONE IN THE GROUP MUST SIGN UP FOR PEERGRADE.
-2. Each individual is assigned 2-3 assignments to review (never your own).
+2. You (the invidiual) are assigned 2-3 assignments to review (never your own).
 3. You get all the feedback that your assignment received.
-4. You rate the quality of the feedback. 
+4. The quality of your feedback is rated by fellow students, and you rate the feedback you received.
 
 If some feedback that you receive appears unfair or wrong, you have the option to flag it so that we can jump in and be the judge on the matter. You can also resolve it without me by anonymously starting a conversation with the reviewer over the flagged feedback. Always be kind.
 
