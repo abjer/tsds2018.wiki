@@ -50,8 +50,10 @@ Before the course starts we expect that you have [prepared for the course](https
 * Week 5 (Mar. 8): *Networks 2*. [UA] Processes on networks: clustering and spreading. Null models.
 
 * Week 6 (Mar. 15): *Spatial data*. [ABN] Learn to efficiently use geolocation data. Topics including working spatial shapes (polygons, lines etc.) and methods for storage, manipulation, changing coordinate system, feature extraction as well as plotting data.
-  * *Preparation:* read the following subsections. 
-    * Gimond (2017)
+  * *Preparation:* 
+    * Install geo packages with the following command: 
+      * `conda install -c conda-forge geopandas folium -y`
+    * Gimond (2017), read the following subsections
       * Required reading:
         * Chapters 1, 2, 3.1.1, 5, 8.2, 8.3, 9, 14.1
       * Further topics:
