@@ -65,7 +65,7 @@ Before the course starts we expect that you have [prepared for the course](https
 
 * Week 7 (Mar. 22): *Text*. [SR] Vectorization, transformations, graphbased and latent representations of text. 
 
-* Week 8 (Apr. 5): *Machine learning 1*. [UA] Introduction to machine learning. Model fitting (underfitting/overfitting), bias/variance tradeoff, model evaluation (training, testing, cross-validation, performance measures).
+* Week 8 (Apr. 5): *Machine learning 1*. [UA] Tree based methods, ensemble learning, cross validation and more. 
 
 * Week 9 (Apr. 12): *Machine learning 2*. [SR] This lecture will focus on how to improve your models using unsupervised learning, semi-supervised learning, and transfer learning. The focus is on feature engineering, learning from unlabeled data and transferring knowledge from other learning tasks.
 
