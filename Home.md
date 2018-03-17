@@ -63,13 +63,23 @@ Before the course starts we expect that you have [prepared for the course](https
       * Ali Winston in The Verge on Feb 27, 2018: [*Palantir has secretly been using New Orleans to test its predictive policing technology*](https://www.theverge.com/2018/2/27/17054740/palantir-predictive-policing-tool-new-orleans-nopd)
 
 
-* Week 7 (Mar. 22): *Text*. [SR] Vectorization, transformations, graphbased and latent representations of text. 
+* Week 7 (Mar. 22): *Text as Data*. [SR] Exploration and Basic Information Retrieval.  
+* *Preparation:* 
+    * Install text processing packages with the following command: 
+      * `conda install -c anaconda nltk`
+      * `conda install -c conda-forge spacy`
+      * `conda install -c anaconda gensim`
+   *Required Readings*
+      *  Chapter 2 and 4. Dan Jurafsky and James H. Martin: [Speech and Language Processing (3rd ed. draft)] (https://web.stanford.edu/~jurafsky/slp3/)
+    *Extra*
+      * Chpt 16-18 Flat Clustering in Christopher D. Manning, Prabhakar Raghavan and Hinrich Schütze, [Introduction to Information Retrieval](https://nlp.stanford.edu/IR-book/)
+      * David Blei 2012: [Probabilistic Topic Modelling](http://www.cs.columbia.edu/~blei/papers/Blei2012.pdf)
 
 * Week 8 (Apr. 5): *Machine learning 1*. [UA] Tree based methods, ensemble learning, cross validation and more. 
 
-* Week 9 (Apr. 12): *Machine learning 2*. [SR] This lecture will focus on how to improve your models using unsupervised learning, semi-supervised learning, and transfer learning. The focus is on feature engineering, learning from unlabeled data and transferring knowledge from other learning tasks.
+* Week 9 (Apr. 12): *Text as Data*. [SR] Computational content analysis. Scaling qualitative evalutions using supervised learning.
+* Week 10 (Apr. 19): *Machine learning 2*. [SR] This lecture will focus on how to improve your models using unsupervised learning, semi-supervised learning, and transfer learning. The focus is on feature engineering, learning from unlabeled data and transferring knowledge from other learning tasks.
 
-* Week 10 (Apr. 19): *Natural language processing*. [SR] Design and train classifiers on text to scale qualitative evaluations. 
 
 * Week 11 (Apr. 26): *Machine learning 3*. [ABN] We will focus on machine learning and causality. In particular we will use some of the newer methods that are hybrids of machine learning and causal inference e.g. [recursive partitioning of trees](http://www.pnas.org/content/113/27/7353.full)
 
