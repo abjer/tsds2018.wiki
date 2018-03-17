@@ -64,13 +64,13 @@ Before the course starts we expect that you have [prepared for the course](https
 
 
 * Week 7 (Mar. 22): *Text as Data*. [SR] Exploration and Basic Information Retrieval.  
-   * *Preparation:* 
+  * *Preparation:* 
     * Install text processing packages with the following command: 
       * `conda install -c anaconda nltk`
       * `conda install -c conda-forge spacy`
       * `conda install -c anaconda gensim`
 
-   *Required Readings*
+    *Required Readings*
       *  Chapter 2 and 4. Dan Jurafsky and James H. Martin: [Speech and Language Processing (3rd ed. draft)] (https://web.stanford.edu/~jurafsky/slp3/)
 
     *Extra*
