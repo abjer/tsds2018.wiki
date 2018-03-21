@@ -26,9 +26,9 @@ There will be two assignments you need to hand in to pass this course (not inclu
 
 **Timeline**
 * Assignment 1
-    * Posted: . . . . . . . . . . March 15, 17:00
-    * Handin due: . . . . . . March 21, 23:59
-    * Peergrading due: . . March 25, 23:59
+    * Posted: . . . . . . . . . . March 16, 17:00
+    * Handin due: . . . . . . March 23, 23:59
+    * Peergrading due: . . March 28, 23:59
 * Assignment 2
     * Posted: . . . . . . . . . . April 26, 17:00,
     * Handin due: . . . . . . May 2, 23:59
