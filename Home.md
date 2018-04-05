@@ -1,6 +1,6 @@
 **Intro**
 
-Welcome to the course wiki for [Topics Social Data Science](https://kurser.ku.dk/course/a%C3%98kk08371u/2017-2018) offered by the University of Copenhagen. This is the wiki page for the course, where you will find all the info you need. The main thing you want to look for here is *course plan* (see below), which outlines the content of each coming session. You'll see that it has most of the sessions sketched out, but as we go information will be added, indicating what you should expect from each session and what you must prepare.
+Welcome to the course wiki for [Topics in Social Data Science](https://kurser.ku.dk/course/a%C3%98kk08371u/2017-2018) offered by the University of Copenhagen. This is the wiki page for the course, where you will find all the info you need. The main thing you want to look for here is *course plan* (see below), which outlines the content of each coming session. You'll see that it has most of the sessions sketched out, but as we go information will be added, indicating what you should expect from each session and what you must prepare.
 
 In the side-bar, there are pages where you can read about other important details of the course, such as general course preparation, the timeline, assignments, evaluation and more. The teaching will consist of a weekly session with lectures and exercises. The sessions are held **Thursday 13-17 in CSS 35-0-12**.
 
