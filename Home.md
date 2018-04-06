@@ -83,7 +83,14 @@ Before the course starts we expect that you have [prepared for the course](https
     * Read chapters 11 and 17 on Machine Learning and Decision Trees in [Data Science from Scratch](https://www.dropbox.com/s/ga50y0visxyx4nl/DSFS_11_17.pdf?dl=0).
     * Read [this blog post](https://towardsdatascience.com/decision-trees-in-machine-learning-641b9c4e8052) on decision trees.
 
-* Week 9 (Apr. 12): *Text as Data*. [SR] Computational content analysis. Scaling qualitative evalutions using supervised learning.
+* Week 9 (Apr. 12): *Text as Data*. [SR] Computational content analysis. Scaling qualitative evalutions using ***supervised*** and ... unsupervised ... learning.
+
+  * *Preparation*:
+    * Read [Sida Wang and Christoffer Mannings article on simple baseline models using only bigram features](http://www.aclweb.org/anthology/P12-2018).
+    * Read ["Machine Translation: Mining Text for Social Theory"](https://www-annualreviews-org.ep.fjernadgang.kb.dk/doi/pdf/10.1146/annurev-soc-081715-074206) by James Evans and Pedro Aceves.
+    * And finally read David Bleis paper on ["Probabistic Topic Models"](http://www.cs.columbia.edu/~blei/papers/Blei2012.pdf)
+
+
 * Week 10 (Apr. 19): *Machine learning 2*. [SR] This lecture will focus on how to improve your models using unsupervised learning, semi-supervised learning, and transfer learning. The focus is on feature engineering, learning from unlabeled data and transferring knowledge from other learning tasks.
 
 
