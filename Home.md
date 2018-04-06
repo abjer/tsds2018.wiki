@@ -83,7 +83,7 @@ Before the course starts we expect that you have [prepared for the course](https
     * Read chapters 11 and 17 on Machine Learning and Decision Trees in [Data Science from Scratch](https://www.dropbox.com/s/ga50y0visxyx4nl/DSFS_11_17.pdf?dl=0).
     * Read [this blog post](https://towardsdatascience.com/decision-trees-in-machine-learning-641b9c4e8052) on decision trees.
 
-* Week 9 (Apr. 12): *Text as Data*. [SR] Computational content analysis. Scaling qualitative evalutions using ***supervised*** and ... unsupervised ... learning.
+* Week 9 (Apr. 12): *Text as Data 2*. [SR] Computational content analysis. Scaling qualitative evalutions using ***supervised*** and ... unsupervised ... learning.
 
   * *Preparation*:
     * Read [Sida Wang and Christoffer Mannings article on simple baseline models using only bigram features](http://www.aclweb.org/anthology/P12-2018).
