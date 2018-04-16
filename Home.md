@@ -94,9 +94,9 @@ Before the course starts we expect that you have [prepared for the course](https
 * Week 10 (Apr. 19): *Machine learning 2*. [SR] This lecture will focus on how to improve your models using unsupervised learning, semi-supervised learning, and transfer learning. The focus is on feature engineering, learning from unlabeled data and transferring knowledge from other learning tasks.
   * *Preparation*:
     * Read the seminal papers on Word Embeddings by Mikolov et. al (2013): [here](http://papers.nips.cc/paper/5021-distributed-representations-of-words-and-phrases-and-their-compositionality.pdf) and [here](https://arxiv.org/pdf/1301.3781.pdf).
-
   * *Inspirational*:
-    * Read Sebastian Ruder's informative [blogpost](http://ruder.io/multi-task-learning-nlp/) on the benefits of auxilliary tasks and Multi-Task learning and this[](https://arxiv.org/abs/1708.00524) brilliant example by Felbo et. al. (2017).
+    * Read Chapter 3 on Semi-Supervised learning in Anders Søgaard's [book](https://ebookcentral.proquest.com/lib/kbdk/detail.action?docID=1207304) on Semi-supervised learning and domain adaptation (2013).
+    * Read Sebastian Ruder's informative [blogpost](http://ruder.io/multi-task-learning-nlp/) on the benefits of auxilliary tasks and Multi-Task learning and [this](https://arxiv.org/abs/1708.00524) brilliant example by Felbo et. al. (2017).
 
 
 * Week 11 (Apr. 26): *Machine learning 3*. [ABN] We will focus on machine learning and causality. In particular we will use some of the newer methods that are hybrids of machine learning and causal inference e.g. [recursive partitioning of trees](http://www.pnas.org/content/113/27/7353.full)
