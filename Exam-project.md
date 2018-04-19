@@ -72,7 +72,17 @@ If you are interested in working with one or more of these datasets or see the a
 The grade for this course is exclusively determined by the project handed in. The project will be judged on a number of dimensions, these include: 
 
 - how the data was obtained (setting up new data collection);
-- how the tools for working with networks, geo-data and text are applied (at least one must be used);
+- how the tools for working with networks, geo-data, text and machine learning are applied (at least one must be used, two is recommended);
 - how the methods are applied and which methods are used; 
 - how results are explained (writing, figures, tables with model output etc.); 
 - the research question and its originality and how it is answered.
+
+## Requirements for project
+
+The exam projects have a number of requirements that must be met, these are: requirement
+
+- Research question (hand in April 30)
+- Groups with up to four members 
+- Project formalia
+  - Report (.pdf file) - note page limits will be specified soon
+  - Documentation in Jupyter Notebook (.ipynb file)
