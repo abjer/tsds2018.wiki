@@ -99,7 +99,15 @@ Before the course starts we expect that you have [prepared for the course](https
     * Read Sebastian Ruder's informative [blogpost](http://ruder.io/multi-task-learning-nlp/) on the benefits of auxilliary tasks and Multi-Task learning and [this](https://arxiv.org/abs/1708.00524) brilliant example by Felbo et. al. (2017).
 
 
-* Week 11 (Apr. 26): *Machine learning 3*. [ABN] We will focus on machine learning and causality. In particular we will use some of the newer methods that are hybrids of machine learning and causal inference e.g. [recursive partitioning of trees](http://www.pnas.org/content/113/27/7353.full)
+* Week 11 (Apr. 26): *Machine learning 3*. [ABN] We will focus on applications of machine learning and its interplay causality. 
+  * *Preparation*, required read:
+    * [Mullainathan, S. and Spiess, J., 2017. Machine learning: an applied econometric approach. Journal of Economic Perspectives, 31(2), pp.87-106.](https://pubs.aeaweb.org/doi/pdfplus/10.1257/jep.31.2.87)
+    * [Athey, S., 2017. Beyond prediction: Using big data for policy problems. Science, 355(6324), pp.483-485.](http://science.sciencemag.org/content/355/6324/483)
+    * [Kleinberg, J., Ludwig, J., Mullainathan, S. and Obermeyer, Z., 2015. Prediction policy problems. American Economic Review, 105(5), pp.491-95.](https://www.aeaweb.org/articles?id=10.1257/aer.p20151023)
+
+  * Optional reading:
+    * [Wager, S. and Athey, S., 2017. Estimation and inference of heterogeneous treatment effects using random forests. Journal of the American Statistical Association.](http://www.tandfonline.com/doi/abs/10.1080/01621459.2017.1319839)
+
 
 * Week 12 (May 3): *Wrap-up/project work*.
 
