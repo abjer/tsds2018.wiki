@@ -81,8 +81,12 @@ The grade for this course is exclusively determined by the project handed in. Th
 
 The exam projects have a number of requirements that must be met, these are: requirement
 
-- Research question (hand in April 30)
+- Research question (hand in April 30, max half page)
 - Groups with up to four members 
 - Project formalia
-  - Report (.pdf file) - note page limits will be specified soon
+  - Report (.pdf file) with the following maximum number of pages:
+    - 1px: 12 pages,
+    - 2px: 16 pages,
+    - 3px: 20 pages,
+    - 4px: 24 pages
   - Documentation in Jupyter Notebook (.ipynb file)
