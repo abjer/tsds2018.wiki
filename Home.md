@@ -110,6 +110,8 @@ Before the course starts we expect that you have [prepared for the course](https
 
 
 * Week 12 (May 3): *Wrap-up/project work*.
+  - *Preparation*: None
+  - You will have a brief opportunity to present your project and get feedback.
 
 * Week 13: *Project work*.
 
