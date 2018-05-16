@@ -84,9 +84,10 @@ The exam projects have a number of requirements that must be met, these are: req
 - Research question (hand in April 30, max half page)
 - Groups with up to four members 
 - Project formalia
-  - Report (.pdf file) with the following maximum number of pages:
-    - 1px: 12 pages,
-    - 2px: 16 pages,
-    - 3px: 20 pages,
-    - 4px: 24 pages
+  - Report (.pdf file) 
+    - The style should be like a light written research article (brief literature review, references to methods etc.)
+    - Grading will be based on this report but process should be document in Jupyter Notebook.
+    - The following maximum number of pages (normalsider): 1 pax: 12 pages, 2 pax: 16 pages, 3 pax: 20 pages, 4 pax: 24 pages.
   - Documentation in Jupyter Notebook (.ipynb file)
+ - Some advice
+   - It is more important that you spent time on calibrating and validating the models you work with rather than using as many models as possible. 
